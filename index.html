@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Health Portal - Cloud-Based Patient Health Record Portal</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
+    <!-- Google Identity Services -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+
+<body>
+    <div id="main">
+        <h2>Patient Health Portal</h2>
+        <div id="form">
+            <input type="text" id="fname" placeholder="First Name" />
+            <input type="text" id="lname" placeholder="Last Name" />
+            <input type="email" id="email" placeholder="Email / Google Account" />
+            <input type="date" id="dob" title="Date of Birth" />
+            <input type="number" id="a" placeholder="Age" />
+            <input type="number" id="h" placeholder="Heart Rate" />
+            <button onclick="go()">Predict & Save</button>
+        </div>
+        <p id="out"></p>
+    </div>
+    <script src="src/stylejs.js"></script>
+</body>
+
+</html>

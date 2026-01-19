@@ -1,0 +1,37 @@
+{
+    "functions": {
+        "source": "functions",
+        "runtime": "python311",
+        "ignore": [
+            "venv",
+            "__pycache__",
+            "*.pyc",
+            ".git",
+            "firebase-debug.log"
+        ]
+    },
+    "hosting": {
+        "public": ".",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**",
+            "functions/**",
+            "dataconnect/**",
+            "health-portal/**"
+        ],
+        "rewrites": [{
+            "source": "**",
+            "destination": "/index.html"
+        }]
+    },
+    "firestore": {
+        "database": "(default)",
+        "location": "us-central1",
+        "rules": "firestore.rules",
+        "indexes": "firestore.indexes.json"
+    },
+    "storage": {
+        "rules": "storage.rules"
+    }
+}

@@ -1,0 +1,8 @@
+firebase-functions
+firebase-admin
+joblib
+scikit-learn
+PyPDF2
+python-docx
+Pillow
+requests

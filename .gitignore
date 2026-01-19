@@ -1,0 +1,25 @@
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+
+# Functions
+functions/venv/
+functions/__pycache__/
+functions/*.pyc
+functions/.python-version
+
+
+# Node modules (if any)
+node_modules/
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,309 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fcf6b1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#main {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    animation: fadeIn 0.5s ease-in;
+    position: relative;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    color: #2D1E2F;
+    margin-bottom: 50 px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #f7b32b 0%, #f72c25 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+#form {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+input:focus {
+    outline: none;
+    border-color: #a9e5bb;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+}
+
+input:hover {
+    border-color: #b8c5f0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #f7b32b 0%, #f72c25 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* Google Sign-in Button Style */
+
+#google-signin-btn {
+    background: white;
+    color: #3c4043;
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    font-family: 'Google Sans', Roboto, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 4px;
+}
+
+#google-signin-btn:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.3);
+    background: #f8f9fa;
+    transform: translateY(-1px);
+}
+
+#google-signin-btn:active {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+    transform: translateY(0);
+}
+
+#google-signin-btn svg {
+    flex-shrink: 0;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
+
+#out {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: 500;
+    min-height: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    line-height: 1.6;
+}
+
+#out.success {
+    background: linear-gradient(135deg, #a9e5bb 0%, #c3e6cb 100%);
+    color: #2d1e2f;
+    border: 2px solid #c3e6cb;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.2);
+}
+
+#out.error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border: 2px solid #f5c6cb;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.2);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+    #main {
+        padding: 25px;
+        margin: 10px;
+        border-radius: 15px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+    input,
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+
+/* Loading animation */
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+
+/* #out:not(:empty)::before {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(102, 126, 234, 0.3);
+    border-radius: 50%;
+    border-top-color: #667eea;
+    animation: spin 1s linear infinite;
+} */
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Input focus animation */
+
+input:focus {
+    animation: inputFocus 0.3s ease;
+}
+
+@keyframes inputFocus {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* Button ripple effect */
+
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+button:active::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Records Modal Styles */
+#recordsModalOverlay {
+    animation: fadeIn 0.3s ease-in;
+}
+
+#recordsModal {
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#recordsModal table {
+    direction: ltr;
+}
+
+#recordsModal table th,
+#recordsModal table td {
+    word-break: break-word;
+}
+
+#recordsModal table tbody tr:hover {
+    background-color: #f8f9fa !important;
+}
+
+/* Scrollbar styling for modal */
+#recordsModal::-webkit-scrollbar {
+    width: 8px;
+}
+
+#recordsModal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#recordsModal::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+#recordsModal::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
